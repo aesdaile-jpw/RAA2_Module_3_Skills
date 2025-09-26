@@ -33,7 +33,7 @@ namespace RAA2_Module_3_Skills
             
             dataItems = new ObservableCollection<string> { "one", "two", "three", "four" };
             grdData.ItemsSource = dataList;
-            Item4Col.ItemsSource = dataItems;
+            //Item4Col.ItemsSource = dataItems;
         }
 
         private void btnOK_Click(object sender, RoutedEventArgs e)
